@@ -9,7 +9,7 @@ export default defineConfig({
     env: {
       CACHE: bindings.kv({ id: process.env.KV_CACHE_ID }),
       SESSIONS_KV: bindings.kv({ id: process.env.KV_SESSIONS_ID }),
-      API: bindings.worker({ worker: 'xaostech-api-production' }),
+      API: bindings.worker({ worker: 'xaostech-api' }),
       CACHE_TTL: bindings.text('3600'),
     },
   },
